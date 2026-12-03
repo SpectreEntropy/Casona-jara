@@ -1,5 +1,5 @@
 /* =====================================
-   CASA ANDINA JARA
+   CASONA JARA
    MAIN JAVASCRIPT
 ===================================== */
 
@@ -385,7 +385,7 @@ if (form) {
         // GENERAR MENSAJE DE WHATSAPP
         // =====================================
 
-        const mensaje = `Hola Casa Andina Jara 👋
+        const mensaje = `Hola Casona JARA👋
 
 Deseo realizar una solicitud de reserva.
 
